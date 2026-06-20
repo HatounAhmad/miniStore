@@ -1,0 +1,97 @@
+:root {
+  --navy: #1b2a4a;
+  --navy-dark: #11192e;
+  --navy-light: #2c4374;
+  --white: #ffffff;
+  --bg-light: #f4f6fa;
+}
+html, body {
+  height: 100%;
+}
+
+
+body > .container {
+  flex: 1 0 auto;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  font-family: 'Cairo', sans-serif;
+  font-size: 18px;
+  background-color: var(--bg-light);
+  color: var(--navy-dark);
+}
+
+a {
+  color: var(--navy);
+}
+
+.navbar {
+  background-color: var(--navy);
+}
+.navbar-brand,
+.nav-link {
+  color: var(--white) !important;
+}
+.nav-link:hover {
+  color: #cdd6e8 !important;
+}
+
+.btn-primary,
+.btn-danger,
+.btn-success {
+  background-color: var(--navy);
+  border-color: var(--navy);
+  color: var(--white);
+}
+.btn-primary:hover,
+.btn-danger:hover,
+.btn-success:hover {
+  background-color: var(--navy-light);
+  border-color: var(--navy-light);
+  color: var(--white);
+}
+.btn-outline-secondary {
+  color: var(--navy);
+  border-color: var(--navy);
+}
+.btn-outline-secondary:hover {
+  background-color: var(--navy);
+  color: var(--white);
+}
+
+.card {
+  border: 1px solid #dde3ee;
+  border-radius: 10px;
+}
+.card-title,
+h4, h5 {
+  color: var(--navy);
+}
+.badge.bg-danger {
+  background-color: var(--navy) !important;
+}
+
+.category-icon {
+  color: var(--navy);
+  font-size: 70px;
+}
+
+.custom-footer {
+  background-color: var(--navy);
+  color: var(--white);
+  padding: 10px 0;
+  font-size: 14px;
+  text-align: center;
+  margin-top: 40px;
+}
+.custom-footer {
+  flex-shrink: 0;
+  background-color: var(--navy);
+  color: var(--white);
+  padding: 10px 0;
+  font-size: 14px;
+  text-align: center;
+  margin-top: 40px;
+}

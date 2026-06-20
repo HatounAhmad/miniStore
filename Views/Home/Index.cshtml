@@ -1,0 +1,27 @@
+﻿@{
+    ViewData["Title"] = "الرئيسية";
+}
+<div class="container">
+    <div class="text-center mb-5">
+        <h1 class="fw-bold">الأقسام الرئيسية للمتجر</h1>
+        <p class="text-muted">أهلاً بكم في الصفحة الرئيسية</p>
+    </div>
+    <div class="row d-flex justify-content-center align-items-center g-4">
+        @foreach (dynamic item in ViewBag.CategoriesList)
+        {
+            <div class="col-md-4">
+                <div class="card text-center h-100">
+                    <div class="card-body">
+                        <div class="mb-4">
+                            <i class="fas @item.Icon category-icon"></i>
+                        </div>
+                        <h4 class="fw-bold mb-4">
+                            @item.Name
+                        </h4>
+                        <a asp-action="Products" asp-route-id="@item.Id" class="btn btn-primary">عرض المنتجات</a>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>

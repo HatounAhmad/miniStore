@@ -1,0 +1,27 @@
+@{
+    ViewData["Title"] = "تفاصيل المنتج";
+}
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-sm-4">
+            <div class="card h-100">
+                <img src="~/images/@ViewBag.Products.Image" class="card-img-top" width="100" height="300" />
+                <div class="card-body text-center">
+                    <h4>
+                        @ViewBag.Products.Name
+                    </h4>
+                    <small class="text-muted">
+                        @ViewBag.Products.Description
+                    </small>
+                    <hr>
+                    <small class="badge bg-danger text-white">
+                        @ViewBag.Products.Price ريال
+                    </small>
+                    <hr>
+                    <button type="button" class="btn btn-primary p-1">أضف إلى السلة</button>
+                    <a asp-action="Index" class="btn btn-outline-secondary p-1">العودة إلى التسوق</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

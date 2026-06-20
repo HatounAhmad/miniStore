@@ -1,0 +1,20 @@
+/* /Views/Shared/_Layout.cshtml.rz.scp.css */
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-3ha8lvglox] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+.border-top[b-3ha8lvglox] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-3ha8lvglox] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-3ha8lvglox] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
